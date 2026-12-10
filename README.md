@@ -2,6 +2,9 @@
 The repository is compromised of Logstash Pipeline files required to be used with the installer script in the repository  
 https://github.com/corelight/ecs-templates
 
+Use the bundled component with the [pack installer](../README.md).
+See [MODIFICATIONS.md](MODIFICATIONS.md) for the local Corelight changes.
+
 The installer in that repository will download the files from this repository therefore using this repository directly is not required nor recommended.
 
 # License
